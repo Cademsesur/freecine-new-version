@@ -151,7 +151,7 @@ export default function Footer() {
             </ul>
             <div className="mt-4">
               <Link
-                href="#pricing"
+                href="https://my.moneyfusion.net/6934655c8ce3cea0b4e2211d"
                 className="inline-block w-full sm:w-auto rounded-lg bg-gradient-to-r from-[#ff2970] to-[#ff9770] px-4 py-2 text-center text-white transition-transform hover:scale-105"
               >
                 Acheter maintenant

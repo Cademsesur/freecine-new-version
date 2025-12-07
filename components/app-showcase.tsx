@@ -145,7 +145,7 @@ export default function AppShowcase() {
                     asChild
                     className={`relative w-full sm:w-auto overflow-hidden bg-gradient-to-r ${index % 3 === 0 ? "from-[#ff2970] to-[#ff9770]" : index % 3 === 1 ? "from-[#7b2cbf] to-[#5a189a]" : "from-[#4cc9f0] to-[#4361ee]"} text-white transition-all duration-300 hover:shadow-[0_0_20px_rgba(255,41,112,0.5)]`}
                   >
-                    <Link href="#pricing">
+                    <Link href="https://my.moneyfusion.net/6934655c8ce3cea0b4e2211d">
                       <span className="relative z-10">Acheter maintenant</span>
                       <span
                         className={`absolute inset-0 bg-gradient-to-r ${index % 3 === 0 ? "from-[#ff2970] to-[#ff9770]" : index % 3 === 1 ? "from-[#7b2cbf] to-[#5a189a]" : "from-[#4cc9f0] to-[#4361ee]"} opacity-0 transition-opacity duration-300 hover:opacity-100`}

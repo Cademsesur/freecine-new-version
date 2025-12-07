@@ -273,7 +273,7 @@ export default function Testimonials() {
                           size="sm"
                           className="relative overflow-hidden bg-gradient-to-r from-[#ff2970] to-[#ff9770] text-white transition-all duration-300 hover:shadow-[0_0_15px_rgba(255,41,112,0.4)]"
                         >
-                          <Link href="#pricing">
+                          <Link href="https://my.moneyfusion.net/6934655c8ce3cea0b4e2211d">
                             <ShoppingCart className="mr-2 h-4 w-4" />
                             <span className="relative z-10">Acheter comme eux</span>
                           </Link>
@@ -390,7 +390,7 @@ export default function Testimonials() {
                           size="sm"
                           className="relative overflow-hidden bg-gradient-to-r from-[#4cc9f0] to-[#7b2cbf] text-white transition-all duration-300 hover:shadow-[0_0_15px_rgba(76,201,240,0.4)]"
                         >
-                          <Link href="#pricing">
+                          <Link href="https://my.moneyfusion.net/6934655c8ce3cea0b4e2211d">
                             <ShoppingCart className="mr-2 h-4 w-4" />
                             <span className="relative z-10">Acheter maintenant</span>
                           </Link>
@@ -467,7 +467,7 @@ export default function Testimonials() {
                             size="sm"
                             className="relative overflow-hidden bg-gradient-to-r from-[#7b2cbf] to-[#ff2970] text-white transition-all duration-300 hover:shadow-[0_0_15px_rgba(123,44,191,0.4)]"
                           >
-                            <Link href="#pricing">
+                            <Link href="https://my.moneyfusion.net/6934655c8ce3cea0b4e2211d">
                               <ShoppingCart className="mr-2 h-4 w-4" />
                               <span className="relative z-10">Acheter maintenant</span>
                             </Link>
@@ -509,7 +509,7 @@ export default function Testimonials() {
             size="lg"
             className="relative overflow-hidden bg-gradient-to-r from-[#ff2970] to-[#ff9770] text-white transition-all duration-300 hover:shadow-[0_0_20px_rgba(255,41,112,0.5)]"
           >
-            <Link href="#pricing">
+            <Link href="https://my.moneyfusion.net/6934655c8ce3cea0b4e2211d">
               <span className="relative z-10">Acheter Freecine maintenant</span>
               <span className="absolute inset-0 bg-gradient-to-r from-[#ff2970] to-[#ff9770] opacity-0 transition-opacity duration-300 hover:opacity-100"></span>
             </Link>

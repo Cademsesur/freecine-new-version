@@ -83,7 +83,7 @@ export default function Hero() {
               size="lg"
               className="relative w-full overflow-hidden bg-gradient-to-r from-[#ff2970] to-[#ff9770] text-white transition-all duration-300 hover:shadow-[0_0_20px_rgba(255,41,112,0.5)] sm:w-auto"
             >
-              <Link href="#pricing">
+              <Link href="https://my.moneyfusion.net/6934655c8ce3cea0b4e2211d">
                 <span className="relative z-10">Acheter maintenant à -66%</span>
                 <span className="absolute inset-0 bg-gradient-to-r from-[#ff2970] to-[#ff9770] opacity-0 transition-opacity duration-300 hover:opacity-100"></span>
               </Link>

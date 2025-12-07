@@ -148,7 +148,7 @@ export default function Features() {
                   asChild
                   className={`relative w-full overflow-hidden bg-gradient-to-r ${benefit.buttonColor} text-white transition-all duration-300 hover:shadow-lg sm:w-auto`}
                 >
-                  <Link href="#pricing">
+                  <Link href="https://my.moneyfusion.net/6934655c8ce3cea0b4e2211d">
                     <span className="relative z-10">Acheter maintenant</span>
                     <span
                       className={`absolute inset-0 bg-gradient-to-r ${benefit.buttonColor} opacity-0 transition-opacity duration-300 hover:opacity-100`}
@@ -196,7 +196,7 @@ export default function Features() {
               size="lg"
               className="relative overflow-hidden bg-gradient-to-r from-[#ff2970] to-[#ff9770] text-white transition-all duration-300 hover:shadow-[0_0_20px_rgba(255,41,112,0.5)]"
             >
-              <Link href="#pricing">
+              <Link href="https://my.moneyfusion.net/6934655c8ce3cea0b4e2211d">
                 <span className="relative z-10">Obtenir Freecine maintenant</span>
                 <span className="absolute inset-0 bg-gradient-to-r from-[#ff2970] to-[#ff9770] opacity-0 transition-opacity duration-300 hover:opacity-100"></span>
               </Link>
